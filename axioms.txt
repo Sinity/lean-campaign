@@ -1,0 +1,7 @@
+Checks.lean:3:0: 'Campaign.integral_period_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checks.lean:4:0: 'Campaign.UnitCircle.derivative_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checks.lean:5:0: 'Campaign.UnitCircle.decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checks.lean:6:0: 'Campaign.UnitCircle.decay_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checks.lean:13:0: 'Campaign.RankOne.affine_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checks.lean:14:0: 'Campaign.RankOne.average_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checks.lean:15:0: 'Campaign.RankOne.average_rank_one' depends on axioms: [propext, Classical.choice, Quot.sound]
